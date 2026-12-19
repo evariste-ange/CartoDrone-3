@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Cartographie de la parcelle par drone et GPS."
+    />
+    <title>Cartographie — CartoDrone</title>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;800&amp;display=swap"
+    />
+    <link rel="stylesheet" href="../css/style.css" />
+    <script src="../js/script.js" defer></script>
+  </head>
+  <body>
+    <a class="evitement" href="#contenu">Aller au contenu</a>
+    <header class="entete-site">
+      <a class="marque" href="../index.html">Carto<span>Drone</span></a>
+      <button
+        class="bouton-menu"
+        type="button"
+        aria-expanded="false"
+        aria-controls="menu"
+      >
+        Menu
+      </button>
+      <nav id="menu" class="menu-principal" aria-label="Menu principal">
+        <ul>
+          <li><a href="../index.html">Accueil</a></li>
+          <li>
+            <a href="cartographie.html" aria-current="page">Cartographie</a>
+          </li>
+          <li><a href="fosse.html">Fosse pédologique</a></li>
+          <li><a href="analyses.html">Analyses du sol</a></li>
+          <li><a href="recommandation.html">Recommandation</a></li>
+          <li><a href="a-propos.html">À propos</a></li>
+          <li class="lien-contact"><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main id="contenu">
+      <section class="bandeau contenu">
+        <div>
+          <p class="surtitre">01 / Données géospatiales</p>
+          <h1>Cartographier <span>pour mieux situer</span></h1>
+          <p>
+            Le drone et le GPS permettent de documenter la parcelle, ses limites
+            et les éléments utiles à l'analyse agronomique.
+          </p>
+          <p><a href="../index.html">Accueil</a> / Cartographie</p>
+        </div>
+        <img
+          src="../images/mains-recoltes.webp"
+          alt="Illustration de mains tenant des récoltes : cabosse, pommes de cajou et plant"
+          width="1080"
+          height="810"
+        />
+        <a class="btn" href="recommandation.html">Tester le recommandateur</a>
+      </section>
+      <section class="contenu panneau deux">
+        <div>
+          <p class="surtitre">De la collecte à la carte</p>
+          <h2 class="orange">Une représentation spatiale du terrain</h2>
+          <p>
+            La cartographie commence par la définition de la zone d'étude et la
+            collecte de points de repère. Les images aériennes acquises par
+            drone peuvent être assemblées en orthomosaïque après traitement
+            photogrammétrique.
+          </p>
+          <p>
+            Le GPS sert à relever des coordonnées et à rattacher les
+            observations à leur position. Les limites et les couches affichées
+            doivent être issues des données réellement collectées.
+          </p>
+          <ul class="coches">
+            <li>Délimitation de la parcelle</li>
+            <li>Points GPS et repères de terrain</li>
+            <li>Prises de vue aériennes</li>
+            <li>Orthomosaïque et interprétation</li>
+          </ul>
+        </div>
+        <div>
+          <div class="video-vide">▶<span>Orthomosaïque à ajouter</span></div>
+          <p>
+            <a href="https://www.fao.org/land-water/geospatial/en"
+              >Consulter une ressource FAO sur les outils géospatiaux (en
+              anglais) ↗</a
+            >
+          </p>
+        </div>
+      </section>
+      <section class="contenu">
+        <p class="surtitre">Chaîne de production</p>
+        <h2>Les étapes de la cartographie</h2>
+        <p class="chapo">
+          La qualité de la carte dépend de la préparation, des conditions
+          d'acquisition et du traitement des données.
+        </p>
+        <ol class="modules etapes">
+          <li>
+            <span aria-hidden="true">01</span>
+            <div>
+              <h3>Préparer la mission</h3>
+              <p>
+                Définir la zone, les objectifs, les conditions de vol et les
+                règles de sécurité applicables.
+              </p>
+            </div>
+          </li>
+          <li>
+            <span aria-hidden="true">02</span>
+            <div>
+              <h3>Collecter</h3>
+              <p>
+                Relever les points GPS et acquérir des images avec un
+                recouvrement adapté.
+              </p>
+            </div>
+          </li>
+          <li>
+            <span aria-hidden="true">03</span>
+            <div>
+              <h3>Traiter</h3>
+              <p>
+                Assembler les images et contrôler la cohérence géométrique des
+                produits cartographiques.
+              </p>
+            </div>
+          </li>
+          <li>
+            <span aria-hidden="true">04</span>
+            <div>
+              <h3>Interpréter</h3>
+              <p>
+                Lire les limites, les pentes, les zones particulières et les
+                observations de terrain.
+              </p>
+            </div>
+          </li>
+        </ol>
+      </section>
+      <section class="contenu fiche">
+        <p class="surtitre">Données de la parcelle</p>
+        <h2>Fiche cartographique</h2>
+        <table>
+          <tr>
+            <th scope="row">Nom / identifiant</th>
+            <td>À compléter</td>
+          </tr>
+          <tr>
+            <th scope="row">Localisation</th>
+            <td>À compléter</td>
+          </tr>
+          <tr>
+            <th scope="row">Coordonnées GPS</th>
+            <td>À compléter</td>
+          </tr>
+          <tr>
+            <th scope="row">Superficie</th>
+            <td>À compléter</td>
+          </tr>
+          <tr>
+            <th scope="row">Drone / capteur</th>
+            <td>À compléter</td>
+          </tr>
+          <tr>
+            <th scope="row">Date de vol</th>
+            <td>À compléter</td>
+          </tr>
+          <tr>
+            <th scope="row">Produit livré</th>
+            <td>À compléter</td>
+          </tr>
+        </table>
+      </section>
+      <section class="contenu panneau">
+        <h2>Mission drone</h2>
+        <div class="video-vide">▶<span>Capsule du vol à ajouter</span></div>
+      </section>
+      <section class="contenu">
+        <h2>Questions sur le vol</h2>
+        <details>
+          <summary>Quel recouvrement entre les photos ?</summary>
+          <p>
+            Souvent 70 à 80 % dans le sens du vol et 60 à 70 % entre les lignes.
+          </p>
+        </details>
+        <details>
+          <summary>Quelle influence a l'altitude ?</summary>
+          <p>
+            Plus le drone vole bas, plus l'image est détaillée, mais il faut
+            davantage de photos.
+          </p>
+        </details>
+        <details>
+          <summary>Peut-on voir la santé des plantes ?</summary>
+          <p>
+            Avec une caméra multispectrale, des indices comme le NDVI aident à
+            repérer des zones à vérifier au sol.
+          </p>
+        </details>
+      </section>
+    </main>
+    <footer class="pied">
+      <div>
+        <p class="marque">Carto<span>Drone</span></p>
+        <p>
+          Observer le terrain, comprendre le sol et éclairer les décisions
+          agricoles.
+        </p>
+      </div>
+      <nav aria-label="Explorer">
+        <h2>Explorer</h2>
+        <ul>
+          <li><a href="cartographie.html">Cartographie</a></li>
+          <li><a href="fosse.html">Fosse pédologique</a></li>
+          <li><a href="analyses.html">Analyses du sol</a></li>
+          <li><a href="recommandation.html">Recommandation</a></li>
+          <li><a href="a-propos.html">À propos</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <p>CartoDrone, Brief 3, décembre 2026. Junior DJONGON</p>
+    </footer>
+  </body>
+</html>

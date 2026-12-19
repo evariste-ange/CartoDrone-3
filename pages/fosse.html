@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Réalisation et lecture d’une fosse pédologique."
+    />
+    <title>Fosse pédologique — CartoDrone</title>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;800&amp;display=swap"
+    />
+    <link rel="stylesheet" href="../css/style.css" />
+    <script src="../js/script.js" defer></script>
+  </head>
+  <body>
+    <a class="evitement" href="#contenu">Aller au contenu</a>
+    <header class="entete-site">
+      <a class="marque" href="../index.html">Carto<span>Drone</span></a>
+      <button
+        class="bouton-menu"
+        type="button"
+        aria-expanded="false"
+        aria-controls="menu"
+      >
+        Menu
+      </button>
+      <nav id="menu" class="menu-principal" aria-label="Menu principal">
+        <ul>
+          <li><a href="../index.html">Accueil</a></li>
+          <li><a href="cartographie.html">Cartographie</a></li>
+          <li>
+            <a href="fosse.html" aria-current="page">Fosse pédologique</a>
+          </li>
+          <li><a href="analyses.html">Analyses du sol</a></li>
+          <li><a href="recommandation.html">Recommandation</a></li>
+          <li><a href="a-propos.html">À propos</a></li>
+          <li class="lien-contact"><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main id="contenu">
+      <section class="entete">
+        <h1>La fosse pédologique</h1>
+        <p>Creuser pour lire le sol couche par couche.</p>
+      </section>
+      <div class="grille">
+        <article class="bloc">
+          <h2>Creuser</h2>
+          <p>
+            Choisir un emplacement représentatif et garder une paroi nette, bien
+            éclairée.
+          </p>
+        </article>
+        <article class="bloc">
+          <h2>Décrire les horizons</h2>
+          <p>
+            Noter pour chacun la profondeur, la couleur, la texture, la
+            structure et les racines.
+          </p>
+        </article>
+        <article class="bloc">
+          <h2>Prélever</h2>
+          <p>Un échantillon par horizon, étiqueté avec sa profondeur.</p>
+        </article>
+      </div>
+      <p>
+        <a href="https://fr.wikipedia.org/wiki/P%C3%A9dologie"
+          >Découvrir la pédologie</a
+        >
+      </p>
+      <section>
+        <h2>Capsule vidéo</h2>
+        <p class="a-completer">
+          À ajouter : le creusement et la lecture du profil.
+        </p>
+      </section>
+      <section>
+        <h2>Explorer un profil type</h2>
+        <p>Touchez un horizon. Tous les sols ne les présentent pas tous.</p>
+        <div class="explorateur">
+          <button
+            type="button"
+            class="couche"
+            aria-pressed="false"
+            data-info="Matière organique en surface : feuilles et débris en décomposition."
+          >
+            Horizon O</button
+          ><button
+            type="button"
+            class="couche"
+            aria-pressed="false"
+            data-info="Couche sombre, mêlant minéraux et humus, riche en racines."
+          >
+            Horizon A</button
+          ><button
+            type="button"
+            class="couche"
+            aria-pressed="false"
+            data-info="Couche d'accumulation : argile, fer et autres éléments venus du dessus."
+          >
+            Horizon B</button
+          ><button
+            type="button"
+            class="couche"
+            aria-pressed="false"
+            data-info="Roche mère altérée, peu transformée."
+          >
+            Horizon C</button
+          ><button
+            type="button"
+            class="couche"
+            aria-pressed="false"
+            data-info="Roche non altérée."
+          >
+            Horizon R
+          </button>
+        </div>
+        <p id="info-horizon" class="bloc" aria-live="polite">
+          Choisissez un horizon.
+        </p>
+      </section>
+      <section>
+        <h2>Sécurité et bons gestes</h2>
+        <details>
+          <summary>Comment creuser sans risque ?</summary>
+          <p>
+            Travailler à plusieurs, éloigner la terre du bord et ne pas entrer
+            dans une fosse instable.
+          </p>
+        </details>
+        <details>
+          <summary>Que faire après ?</summary>
+          <p>
+            Reboucher en remettant les couches dans leur ordre, la terre de
+            surface en dernier.
+          </p>
+        </details>
+      </section>
+    </main>
+    <footer class="pied">
+      <div>
+        <p class="marque">Carto<span>Drone</span></p>
+        <p>
+          Observer le terrain, comprendre le sol et éclairer les décisions
+          agricoles.
+        </p>
+      </div>
+      <nav aria-label="Explorer">
+        <h2>Explorer</h2>
+        <ul>
+          <li><a href="cartographie.html">Cartographie</a></li>
+          <li><a href="fosse.html">Fosse pédologique</a></li>
+          <li><a href="analyses.html">Analyses du sol</a></li>
+          <li><a href="recommandation.html">Recommandation</a></li>
+          <li><a href="a-propos.html">À propos</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <p>CartoDrone, Brief 3, décembre 2026. Junior DJONGON</p>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Cartographie par drone, fosse pédologique, analyses du sol et conseil de cultures."
+    />
+    <title>Accueil — CartoDrone</title>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;800&amp;display=swap"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/script.js" defer></script>
+  </head>
+  <body>
+    <a class="evitement" href="#contenu">Aller au contenu</a>
+    <header class="entete-site">
+      <a class="marque" href="index.html">Carto<span>Drone</span></a>
+      <button
+        class="bouton-menu"
+        type="button"
+        aria-expanded="false"
+        aria-controls="menu"
+      >
+        Menu
+      </button>
+      <nav id="menu" class="menu-principal" aria-label="Menu principal">
+        <ul>
+          <li><a href="index.html" aria-current="page">Accueil</a></li>
+          <li><a href="pages/cartographie.html">Cartographie</a></li>
+          <li><a href="pages/fosse.html">Fosse pédologique</a></li>
+          <li><a href="pages/analyses.html">Analyses du sol</a></li>
+          <li><a href="pages/recommandation.html">Recommandation</a></li>
+          <li><a href="pages/a-propos.html">À propos</a></li>
+          <li class="lien-contact"><a href="pages/contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main id="contenu">
+      <section class="hero contenu">
+        <div class="hero-texte">
+          <p class="surtitre trait">Géoscience, pédologie, agriculture</p>
+          <h1>
+            Lire le paysage <span>Comprendre le sol</span> Agir avec précision
+          </h1>
+          <p>
+            CartoDrone rassemble les données géographiques et pédologiques d'une
+            parcelle pour mieux comprendre son potentiel agricole et guider les
+            décisions.
+          </p>
+        </div>
+        <figure>
+          <img
+            src="images/drone-terrain.webp"
+            alt="Homme pilotant un drone avec une tablette face à un paysage agricole"
+            width="1080"
+            height="810"
+          />
+          <figcaption class="bulle haut">
+            Cartographie<br />Drone + GPS
+          </figcaption>
+          <figcaption class="bulle bas">
+            Du terrain à la décision<br />Une lecture structurée
+          </figcaption>
+
+          <figcaption class="bulle bas-blanc"></figcaption>
+        </figure>
+        <p class="actions">
+          <a class="btn" href="#modules">Explorer le projet</a>
+          <a class="btn contour" href="pages/recommandation.html"
+            >Tester le recommandateur</a
+          >
+        </p>
+      </section>
+      <ul class="chiffres">
+        <li><strong>01</strong> Parcelle étudiée</li>
+        <li><strong>GPS</strong> Collecte géographique</li>
+        <li><strong>4</strong> Modules pédagogiques</li>
+        <li><strong>360°</strong> Lecture du terrain</li>
+      </ul>
+      <section class="contenu" id="modules">
+        <p class="surtitre">Explorer la démarche</p>
+        <h2>Quatre modules <span class="orange">Une vision du sol</span></h2>
+        <p class="chapo">
+          Chaque module apporte une pièce du diagnostic : la position de la
+          parcelle, la structure du sol, ses propriétés et les pistes de
+          valorisation agricole.
+        </p>
+        <div class="modules">
+          <article class="module">
+            <p class="surtitre">Géospatial</p>
+            <h3>Cartographie</h3>
+            <p>
+              Comprendre le terrain grâce aux données GPS, aux prises de vue
+              aériennes et à l'orthomosaïque.
+            </p>
+            <a href="pages/cartographie.html">Explorer la cartographie ↗</a>
+          </article>
+          <article class="module">
+            <p class="surtitre">Pédologie</p>
+            <h3>Fosse pédologique</h3>
+            <p>
+              Observer les horizons, la profondeur, la structure et les
+              caractéristiques visibles du profil.
+            </p>
+            <a href="pages/fosse.html">Explorer la fosse ↗</a>
+          </article>
+          <article class="module">
+            <p class="surtitre">Laboratoire</p>
+            <h3>Analyses du sol</h3>
+            <p>
+              Lire le pH, la matière organique et les éléments nutritifs à
+              partir de résultats mesurés.
+            </p>
+            <a href="pages/analyses.html">Explorer les analyses ↗</a>
+          </article>
+          <article class="module">
+            <p class="surtitre">Aide à la décision</p>
+            <h3>Recommandation</h3>
+            <p>
+              Explorer les conditions d'une culture et estimer des apports de
+              référence, à confirmer localement.
+            </p>
+            <a href="pages/recommandation.html">Lancer l'outil ↗</a>
+          </article>
+        </div>
+      </section>
+      <section class="bande methode">
+        <div>
+          <p class="surtitre">Méthode de travail</p>
+          <h2>
+            Du relevé terrain à la
+            <span class="orange">décision agricole.</span>
+          </h2>
+          <p>
+            Une démarche progressive permet de relier les observations du
+            terrain aux analyses, puis aux besoins des cultures.
+          </p>
+          <a class="btn clair" href="pages/cartographie.html"
+            >Découvrir la démarche</a
+          >
+        </div>
+        <ol>
+          <li>
+            <span aria-hidden="true">01</span>
+            <div>
+              <h3>Localiser et cartographier</h3>
+              <p>Collecter les coordonnées GPS et les images aériennes.</p>
+            </div>
+          </li>
+          <li>
+            <span aria-hidden="true">02</span>
+            <div>
+              <h3>Observer le profil</h3>
+              <p>
+                Décrire les horizons et les propriétés morphologiques du sol.
+              </p>
+            </div>
+          </li>
+          <li>
+            <span aria-hidden="true">03</span>
+            <div>
+              <h3>Analyser les échantillons</h3>
+              <p>Interpréter les paramètres physico-chimiques mesurés.</p>
+            </div>
+          </li>
+          <li>
+            <span aria-hidden="true">04</span>
+            <div>
+              <h3>Orienter les cultures</h3>
+              <p>
+                Comparer les conditions du sol aux références agronomiques
+                disponibles.
+              </p>
+            </div>
+          </li>
+        </ol>
+      </section>
+      <section class="contenu capsules">
+        <div>
+          <p class="surtitre">Apprendre par le terrain</p>
+          <h2>
+            Les gestes expliqués <span class="vert">en capsules vidéos</span>
+          </h2>
+        </div>
+        <div class="video-vide">▶<span>Présentation du projet</span></div>
+        <div class="vignettes">
+          <div class="video-vide">▶<span>Vol du drone</span></div>
+          <div class="video-vide">▶<span>Fosse</span></div>
+          <div class="video-vide">▶<span>Prélèvement</span></div>
+          <div class="video-vide">▶<span>Recommandation</span></div>
+        </div>
+      </section>
+      <section class="contenu">
+        <h2>Lexique du sol et du drone</h2>
+        <label for="recherche">Chercher un mot</label
+        ><input id="recherche" type="search" />
+        <dl class="lexique">
+          <div class="bloc">
+            <dt>Horizon</dt>
+            <dd>
+              Couche du sol qui se distingue par sa couleur, sa texture ou sa
+              structure.
+            </dd>
+          </div>
+          <div class="bloc">
+            <dt>Texture</dt>
+            <dd>Proportions de sable, de limon et d'argile.</dd>
+          </div>
+          <div class="bloc">
+            <dt>Structure</dt>
+            <dd>Manière dont les particules s'assemblent en agrégats.</dd>
+          </div>
+          <div class="bloc">
+            <dt>Humus</dt>
+            <dd>Matière organique transformée et relativement stable.</dd>
+          </div>
+          <div class="bloc">
+            <dt>Densité apparente</dt>
+            <dd>Masse de sol sec par unité de volume, pores compris.</dd>
+          </div>
+          <div class="bloc">
+            <dt>Orthophoto</dt>
+            <dd>
+              Image aérienne corrigée des déformations, sur laquelle on peut
+              mesurer.
+            </dd>
+          </div>
+          <div class="bloc">
+            <dt>Recouvrement</dt>
+            <dd>Part commune entre deux photos voisines.</dd>
+          </div>
+          <div class="bloc">
+            <dt>Amendement</dt>
+            <dd>
+              Apport qui améliore les propriétés du sol, comme le compost ou la
+              chaux.
+            </dd>
+          </div>
+        </dl>
+        <p id="aucun" role="status"></p>
+      </section>
+    </main>
+    <footer class="pied">
+      <div>
+        <p class="marque">Carto<span>Drone</span></p>
+        <p>
+          Observer le terrain, comprendre le sol et éclairer les décisions
+          agricoles.
+        </p>
+      </div>
+      <nav aria-label="Explorer">
+        <h2>Explorer</h2>
+        <ul>
+          <li><a href="pages/cartographie.html">Cartographie</a></li>
+          <li><a href="pages/fosse.html">Fosse pédologique</a></li>
+          <li><a href="pages/analyses.html">Analyses du sol</a></li>
+          <li><a href="pages/recommandation.html">Recommandation</a></li>
+          <li><a href="pages/a-propos.html">À propos</a></li>
+          <li><a href="pages/contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <p>CartoDrone, Brief 3, décembre 2026. Junior DJONGON</p>
+    </footer>
+  </body>
+</html>

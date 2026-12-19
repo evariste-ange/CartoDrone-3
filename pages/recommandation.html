@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Choisissez une culture et voyez les apports nécessaires sur ce sol."
+    />
+    <title>Recommandation — CartoDrone</title>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;800&amp;display=swap"
+    />
+    <link rel="stylesheet" href="../css/style.css" />
+    <script src="../js/donnees.js" defer></script>
+    <script src="../js/script.js" defer></script>
+  </head>
+  <body>
+    <a class="evitement" href="#contenu">Aller au contenu</a>
+    <header class="entete-site">
+      <a class="marque" href="../index.html">Carto<span>Drone</span></a>
+      <button
+        class="bouton-menu"
+        type="button"
+        aria-expanded="false"
+        aria-controls="menu"
+      >
+        Menu
+      </button>
+      <nav id="menu" class="menu-principal" aria-label="Menu principal">
+        <ul>
+          <li><a href="../index.html">Accueil</a></li>
+          <li><a href="cartographie.html">Cartographie</a></li>
+          <li><a href="fosse.html">Fosse pédologique</a></li>
+          <li><a href="analyses.html">Analyses du sol</a></li>
+          <li>
+            <a href="recommandation.html" aria-current="page">Recommandation</a>
+          </li>
+          <li><a href="a-propos.html">À propos</a></li>
+          <li class="lien-contact"><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main id="contenu">
+      <section class="entete">
+        <h1>Que peut-on semer ici ?</h1>
+        <p>Choisissez une culture pour la comparer au sol analysé.</p>
+      </section>
+      <p>
+        <label for="culture">Culture</label
+        ><select id="culture">
+          <option value="">Choisir une culture</option>
+        </select>
+      </p>
+      <div id="resultat" aria-live="polite"></div>
+      <details class="bloc">
+        <summary>Simuler un autre sol</summary>
+        <form id="simulation">
+          <label for="surfaceHa">Surface (ha)</label
+          ><input
+            id="surfaceHa"
+            name="surfaceHa"
+            type="number"
+            min="0"
+            step="any"
+            required
+          /><label for="profondeurCm">Profondeur (cm)</label
+          ><input
+            id="profondeurCm"
+            name="profondeurCm"
+            type="number"
+            min="0"
+            step="any"
+            required
+          /><label for="densiteApparente">Densité apparente (t/m³)</label
+          ><input
+            id="densiteApparente"
+            name="densiteApparente"
+            type="number"
+            min="0"
+            step="any"
+            required
+          /><label for="ph">pH</label
+          ><input
+            id="ph"
+            name="ph"
+            type="number"
+            min="0"
+            step="any"
+            required
+          /><label for="azote">N (kg/ha)</label
+          ><input
+            id="azote"
+            name="azote"
+            type="number"
+            min="0"
+            step="any"
+            required
+          /><label for="phosphore">P2O5 (kg/ha)</label
+          ><input
+            id="phosphore"
+            name="phosphore"
+            type="number"
+            min="0"
+            step="any"
+            required
+          /><label for="potassium">K2O (kg/ha)</label
+          ><input
+            id="potassium"
+            name="potassium"
+            type="number"
+            min="0"
+            step="any"
+            required
+          /><label for="matiereOrganique">Matière organique (%)</label
+          ><input
+            id="matiereOrganique"
+            name="matiereOrganique"
+            type="number"
+            min="0"
+            step="any"
+            required
+          /><label for="texture">Texture</label
+          ><select id="texture" name="texture">
+            <option>sableuse</option>
+            <option>sablo-limoneuse</option>
+            <option>limoneuse</option>
+            <option>limono-argileuse</option>
+            <option>argileuse</option></select
+          ><button type="submit">Simuler</button>
+        </form>
+        <p>Une simulation ne remplace pas vos analyses.</p>
+      </details>
+    </main>
+    <footer class="pied">
+      <div>
+        <p class="marque">Carto<span>Drone</span></p>
+        <p>
+          Observer le terrain, comprendre le sol et éclairer les décisions
+          agricoles.
+        </p>
+      </div>
+      <nav aria-label="Explorer">
+        <h2>Explorer</h2>
+        <ul>
+          <li><a href="cartographie.html">Cartographie</a></li>
+          <li><a href="fosse.html">Fosse pédologique</a></li>
+          <li><a href="analyses.html">Analyses du sol</a></li>
+          <li><a href="recommandation.html">Recommandation</a></li>
+          <li><a href="a-propos.html">À propos</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <p>CartoDrone, Brief 3, décembre 2026. Junior DJONGON</p>
+    </footer>
+  </body>
+</html>

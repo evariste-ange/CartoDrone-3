@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Formulaire de contact du projet CartoDrone."
+    />
+    <title>Contact — CartoDrone</title>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;800&amp;display=swap"
+    />
+    <link rel="stylesheet" href="../css/style.css" />
+    <script src="../js/script.js" defer></script>
+  </head>
+  <body>
+    <a class="evitement" href="#contenu">Aller au contenu</a>
+    <header class="entete-site">
+      <a class="marque" href="../index.html">Carto<span>Drone</span></a>
+      <button
+        class="bouton-menu"
+        type="button"
+        aria-expanded="false"
+        aria-controls="menu"
+      >
+        Menu
+      </button>
+      <nav id="menu" class="menu-principal" aria-label="Menu principal">
+        <ul>
+          <li><a href="../index.html">Accueil</a></li>
+          <li><a href="cartographie.html">Cartographie</a></li>
+          <li><a href="fosse.html">Fosse pédologique</a></li>
+          <li><a href="analyses.html">Analyses du sol</a></li>
+          <li><a href="recommandation.html">Recommandation</a></li>
+          <li><a href="a-propos.html">À propos</a></li>
+          <li class="lien-contact">
+            <a href="contact.html" aria-current="page">Contact</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <main id="contenu">
+      <section class="entete">
+        <h1>Contact</h1>
+        <p>Une question sur la parcelle ou sur un sol à étudier ?</p>
+      </section>
+      <form id="formulaire" novalidate>
+        <label for="nom">Nom</label
+        ><input
+          id="nom"
+          name="nom"
+          type="text"
+          required
+          autocomplete="name"
+        /><label for="email">Adresse e-mail</label
+        ><input
+          id="email"
+          name="email"
+          type="email"
+          required
+          autocomplete="email"
+        /><label for="profil">Vous êtes</label
+        ><select id="profil" name="profil" required>
+          <option value="">Choisir</option>
+          <option>Agriculteur</option>
+          <option>Élève</option>
+          <option>Autre</option></select
+        ><label for="surface">Surface en hectares (facultatif)</label
+        ><input
+          id="surface"
+          name="surface"
+          type="number"
+          min="0"
+          step="0.01"
+        /><label for="sujet">Sujet</label
+        ><select id="sujet" name="sujet" required>
+          <option value="">Choisir</option>
+          <option>Cartographie</option>
+          <option>Analyse du sol</option>
+          <option>Cultures</option></select
+        ><label for="message">Message (20 caractères minimum)</label
+        ><textarea
+          id="message"
+          name="message"
+          rows="5"
+          minlength="20"
+          required
+        ></textarea>
+        <p id="compteur">0 caractère</p>
+        <button type="submit">Vérifier mon message</button>
+        <p id="retour" role="status"></p>
+      </form>
+    </main>
+    <footer class="pied">
+      <div>
+        <p class="marque">Carto<span>Drone</span></p>
+        <p>
+          Observer le terrain, comprendre le sol et éclairer les décisions
+          agricoles.
+        </p>
+      </div>
+      <nav aria-label="Explorer">
+        <h2>Explorer</h2>
+        <ul>
+          <li><a href="cartographie.html">Cartographie</a></li>
+          <li><a href="fosse.html">Fosse pédologique</a></li>
+          <li><a href="analyses.html">Analyses du sol</a></li>
+          <li><a href="recommandation.html">Recommandation</a></li>
+          <li><a href="a-propos.html">À propos</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <p>CartoDrone, Brief 3, décembre 2026. Junior DJONGON</p>
+    </footer>
+  </body>
+</html>

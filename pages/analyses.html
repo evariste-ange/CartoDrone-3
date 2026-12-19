@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Analyses physico-chimiques du sol." />
+    <title>Analyses du sol — CartoDrone</title>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;800&amp;display=swap"
+    />
+    <link rel="stylesheet" href="../css/style.css" />
+    <script src="../js/script.js" defer></script>
+  </head>
+  <body>
+    <a class="evitement" href="#contenu">Aller au contenu</a>
+    <header class="entete-site">
+      <a class="marque" href="../index.html">Carto<span>Drone</span></a>
+      <button
+        class="bouton-menu"
+        type="button"
+        aria-expanded="false"
+        aria-controls="menu"
+      >
+        Menu
+      </button>
+      <nav id="menu" class="menu-principal" aria-label="Menu principal">
+        <ul>
+          <li><a href="../index.html">Accueil</a></li>
+          <li><a href="cartographie.html">Cartographie</a></li>
+          <li><a href="fosse.html">Fosse pédologique</a></li>
+          <li>
+            <a href="analyses.html" aria-current="page">Analyses du sol</a>
+          </li>
+          <li><a href="recommandation.html">Recommandation</a></li>
+          <li><a href="a-propos.html">À propos</a></li>
+          <li class="lien-contact"><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main id="contenu">
+      <section class="entete">
+        <h1>Les analyses du sol</h1>
+        <p>Ce que le sol contient et ce que les plantes peuvent y trouver.</p>
+      </section>
+      <div class="grille">
+        <article class="bloc">
+          <h2>pH</h2>
+          <p>Il mesure l'acidité et influence la disponibilité des éléments.</p>
+        </article>
+        <article class="bloc">
+          <h2>N, P et K</h2>
+          <p>
+            Azote, phosphore et potassium sont les principaux éléments
+            nutritifs.
+          </p>
+        </article>
+        <article class="bloc">
+          <h2>Matière organique et texture</h2>
+          <p>Elles jouent sur la réserve en eau et la fertilité.</p>
+        </article>
+      </div>
+      <p>
+        <a href="https://www.fao.org/soils-portal/fr/"
+          >Portail des sols de la FAO</a
+        >
+      </p>
+      <section>
+        <h2>Capsule vidéo</h2>
+        <p class="a-completer">À ajouter : le prélèvement et les résultats.</p>
+      </section>
+      <section class="bloc">
+        <h2>Lire un pH</h2>
+        <label for="ph">pH : <output id="ph-valeur">6,5</output></label
+        ><input id="ph" type="range" min="4" max="9" step="0.1" value="6.5" />
+        <p id="ph-texte" aria-live="polite"></p>
+      </section>
+      <section>
+        <h2>Du prélèvement au résultat</h2>
+        <details>
+          <summary>Comment prélever ?</summary>
+          <p>
+            Prendre plusieurs points en zigzag à la même profondeur, mélanger,
+            puis garder un échantillon composite.
+          </p>
+        </details>
+        <details>
+          <summary>Que faut-il éviter ?</summary>
+          <p>
+            Les bords de parcelle, les tas de fumier et les zones qui viennent
+            de recevoir de l'engrais.
+          </p>
+        </details>
+        <details>
+          <summary>Azote, phosphore, potassium : à quoi servent-ils ?</summary>
+          <p>
+            L'azote soutient la croissance des feuilles, le phosphore les
+            racines, le potassium la régulation de l'eau.
+          </p>
+        </details>
+      </section>
+    </main>
+    <footer class="pied">
+      <div>
+        <p class="marque">Carto<span>Drone</span></p>
+        <p>
+          Observer le terrain, comprendre le sol et éclairer les décisions
+          agricoles.
+        </p>
+      </div>
+      <nav aria-label="Explorer">
+        <h2>Explorer</h2>
+        <ul>
+          <li><a href="cartographie.html">Cartographie</a></li>
+          <li><a href="fosse.html">Fosse pédologique</a></li>
+          <li><a href="analyses.html">Analyses du sol</a></li>
+          <li><a href="recommandation.html">Recommandation</a></li>
+          <li><a href="a-propos.html">À propos</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <p>CartoDrone, Brief 3, décembre 2026. Junior DJONGON</p>
+    </footer>
+  </body>
+</html>
