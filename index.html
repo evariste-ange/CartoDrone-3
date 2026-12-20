@@ -10,7 +10,7 @@
     <title>Accueil — CartoDrone</title>
     <link
       rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;800&amp;display=swap"
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;800&;display=swap"
     />
     <link rel="stylesheet" href="css/style.css" />
     <script src="js/script.js" defer></script>
@@ -186,12 +186,22 @@
             Les gestes expliqués <span class="vert">en capsules vidéos</span>
           </h2>
         </div>
-        <div class="video-vide">▶<span>Présentation du projet</span></div>
+        <video controls class="video-vide" width="600">
+          <source src="videos/video-presentation-du-projet.mp4">
+        </video>
         <div class="vignettes">
-          <div class="video-vide">▶<span>Vol du drone</span></div>
-          <div class="video-vide">▶<span>Fosse</span></div>
-          <div class="video-vide">▶<span>Prélèvement</span></div>
-          <div class="video-vide">▶<span>Recommandation</span></div>
+          <video controls class="video-vide" width="250">
+            <source src="videos/video-vol-du-drone.mp4">
+           </video>
+          <video controls class="video-vide" width="250">
+            <source src="videos/video-prelevement.mp4">
+          </video>
+          <video controls class="video-vide" width="250">
+            <source src="videos/video-vol-du-drone.mp4">
+          </video>
+          <video controls class="video-vide" width="250">
+            <source src="videos/video-vol-du-drone.mp4">
+          </video>
         </div>
       </section>
       <section class="contenu">

@@ -92,6 +92,12 @@ main > * {
   padding: 0.5rem;
   z-index: 2;
 }
+video {
+  width: 100%;
+  max-width: 700px;
+  height: auto;
+  display: block;
+}
 
 /* ===== EN-TÊTE ET MENU ===== */
 

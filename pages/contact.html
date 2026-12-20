@@ -10,7 +10,7 @@
     <title>Contact — CartoDrone</title>
     <link
       rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;800&amp;display=swap"
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;800&;display=swap"
     />
     <link rel="stylesheet" href="../css/style.css" />
     <script src="../js/script.js" defer></script>
@@ -46,22 +46,23 @@
         <h1>Contact</h1>
         <p>Une question sur la parcelle ou sur un sol à étudier ?</p>
       </section>
-      <form id="formulaire" novalidate>
+      <form id="formulaire">
         <label for="nom">Nom</label
         ><input
           id="nom"
           name="nom"
           type="text"
+          placeholder="Junior DJONGON"
           required
-          autocomplete="name"
         /><label for="email">Adresse e-mail</label
         ><input
           id="email"
           name="email"
           type="email"
+          placeholder="exemple@gmail.com"
           required
           autocomplete="email"
-        /><label for="profil">Vous êtes</label
+        /><label for="profil">Votre profil</label
         ><select id="profil" name="profil" required>
           <option value="">Choisir</option>
           <option>Agriculteur</option>
@@ -88,8 +89,7 @@
           minlength="20"
           required
         ></textarea>
-        <p id="compteur">0 caractère</p>
-        <button type="submit">Vérifier mon message</button>
+        <button type="submit">Envoyer</button>
         <p id="retour" role="status"></p>
       </form>
     </main>

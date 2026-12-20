@@ -98,12 +98,7 @@ function afficherResultat() {
       (t) => ajouter(ligne, "td", t),
     );
   });
-  if (culture.aVerifier)
-    ajouter(
-      resultat,
-      "p",
-      "Valeurs indicatives, à vérifier avec votre formateur.",
-    );
+  if (culture.aVerifier) ajouter(resultat, "p", "Valeurs indicatives");
 }
 if (choix) {
   besoinsCultures.forEach((c) => {
@@ -112,21 +107,75 @@ if (choix) {
   choix.addEventListener("change", afficherResultat);
 }
 
+// ===== FORMULAIRE DE SIMULATION =====
+
+const formulaireSimulation = document.querySelector("#simulation");
+
+if (formulaireSimulation) {
+  formulaireSimulation.addEventListener("submit", (e) => {
+    e.preventDefault();
+
+    // Récupérer les valeurs du formulaire
+    const donnees = new FormData(formulaireSimulation);
+
+    solSimule = {
+      surfaceHa: Number(donnees.get("surfaceHa")),
+      profondeurCm: Number(donnees.get("profondeurCm")),
+      densiteApparente: Number(donnees.get("densiteApparente")),
+
+      ph: Number(donnees.get("ph")),
+      azote: Number(donnees.get("azote")),
+      phosphore: Number(donnees.get("phosphore")),
+      potassium: Number(donnees.get("potassium")),
+
+      matiereOrganique: Number(donnees.get("matiereOrganique")),
+      texture: donnees.get("texture"),
+    };
+
+    // Actualiser les recommandations
+    afficherResultat();
+  });
+}
+
 // ===== FORMULAIRE DE CONTACT (pages/contact.html) =====
 
 const formulaire = document.querySelector("#formulaire");
+
 if (formulaire) {
-  const message = document.querySelector("#message");
   const retour = document.querySelector("#retour");
-  message.addEventListener("input", () => {
-    document.querySelector("#compteur").textContent =
-      `${message.value.length} caractères`;
-  });
-  formulaire.addEventListener("submit", (e) => {
+
+  formulaire.addEventListener("submit", async (e) => {
     e.preventDefault();
+
+    // Vérifier les champs obligatoires
     if (!formulaire.reportValidity()) return;
-    retour.textContent =
-      "Message valide. Ce site de démonstration ne l’envoie pas.";
+
+    // Informer le visiteur
+    retour.textContent = "Envoi en cours...";
+
+    try {
+      const reponse = await fetch("https://formspree.io/f/mljnpjaz", {
+        method: "POST",
+        body: new FormData(formulaire),
+        headers: {
+          Accept: "application/json",
+        },
+      });
+
+      if (reponse.ok) {
+        retour.textContent =
+          "Votre message a été envoyé avec succès ! Merci de nous avoir contactés.";
+
+        formulaire.reset();
+      } else {
+        retour.textContent = "Une erreur est survenue. Veuillez réessayer.";
+      }
+    } catch (erreur) {
+      retour.textContent =
+        "Impossible de contacter le serveur. Vérifiez votre connexion.";
+
+      console.error("Erreur :", erreur);
+    }
   });
 }
 
