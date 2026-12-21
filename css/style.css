@@ -27,6 +27,7 @@ body {
   line-height: 1.6;
   background: var(--fond);
   color: var(--texte);
+  overflow-x: hidden;
 }
 img {
   max-width: 100%;
@@ -96,6 +97,9 @@ video {
   width: 100%;
   max-width: 700px;
   height: auto;
+  aspect-ratio: 16/9;
+  overflow: hidden;
+  object-fit: contain;
   display: block;
 }
 
@@ -527,8 +531,8 @@ td {
 }
 @media (prefers-reduced-motion: reduce) {
   * {
-    animation: none !important;
-    transition: none !important;
+    animation: none;
+    transition: none;
   }
 }
 
